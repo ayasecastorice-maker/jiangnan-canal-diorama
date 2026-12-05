@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#dbe1ce">
+  <title>汀桥早市 · 江南水巷</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <canvas id="world" tabindex="0" aria-label="江南水巷的清晨，可拖动环绕，滚轮缩放，双击对焦。方向键环绕，Home 返回全景。"></canvas>
+    <header>
+      <div class="identity"><span class="seal" aria-hidden="true">水<br>巷</span><div><h1>汀桥早市</h1><p>江南水巷 · 清晨</p></div></div>
+      <div class="modes"><button id="close-view" type="button" hidden>看细部</button><button id="waves" type="button" aria-pressed="true">水波</button><button id="orbit" type="button" aria-pressed="false">自动环绕</button></div>
+    </header>
+    <p id="notice" role="status">正在搭建水巷…</p>
+    <footer>
+      <p class="guide"><span class="desktop">拖动环绕 · 滚轮缩放 · 双击对焦</span><span class="touch">单指环绕 · 双指缩放和平移</span></p>
+      <nav aria-label="观察视角"><button data-view="all" aria-pressed="true">全景</button><button data-view="bridge">石拱桥</button><button data-view="boat">乌篷船</button><button data-view="tea">临水茶铺</button><button data-view="market">早摊</button></nav>
+    </footer>
+  </main>
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/reflector.js"></script>
+  <script src="geometry.js"></script>
+  <script src="stonework.js"></script>
+  <script src="houses.js"></script>
+  <script src="riverlife.js"></script>
+  <script src="steamers.js"></script>
+  <script src="market.js"></script>
+  <script src="water.js"></script>
+  <script src="lens.js"></script>
+  <script src="viewer.js"></script>
+</body>
+</html>
